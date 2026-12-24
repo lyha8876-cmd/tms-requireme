@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem Kanban Board (GitHub Projects)
+    url: https://github.com/lyha8876-cmd/tms-requireme/projects
+    about: Xem trạng thái các yêu cầu TMS trên Kanban board
+  - name: Xem Traceability Matrix
+    url: https://github.com/lyha8876-cmd/tms-requireme/blob/main/docs/TRACEABILITY_MATRIX.md
+    about: Xem ma trận traceability NEED -> FEAT -> UC -> SUPL của dự án TMS
+  - name: Xem Milestones (3 Phase TMS)
+    url: https://github.com/lyha8876-cmd/tms-requireme/milestones
+    about: Theo dõi tiến độ 3 giai đoạn MVP, Enhanced, Advanced
